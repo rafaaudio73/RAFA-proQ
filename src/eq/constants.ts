@@ -33,20 +33,27 @@ export const EQ_COLORS = {
   visualizerBar: 'rgba(105, 230, 210, 0.5)',
 } as const;
 
-export type PresetName = 'Flat' | 'Bass' | 'Vocal' | 'Bright';
+export type PresetName = 'Flat' | 'Bass' | 'BASS HORREG' | 'Vocal' | 'Bright';
 
-export const PRESET_NAMES: PresetName[] = ['Flat', 'Bass', 'Vocal', 'Bright'];
+export const PRESET_NAMES: PresetName[] = [
+  'Flat',
+  'Bass',
+  'Vocal',
+  'Bright',
+  'BASS HORREG',
+];
 
 export const PRESET_GAINS: Record<PresetName, number[]> = {
   Flat: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
   Bass: [7, 7, 6, 5, 4, 3, 2, 1, 0, 0, 0, -1, -1, -2, -2],
+  'BASS HORREG': [12, 12, 11, 9, 6, 1, -2, -2, -1, 0, 2, 3, 4, 5, 5],
   Vocal: [-3, -2, -2, -1, 0, 2, 4, 5, 4, 3, 2, 1, 0, -1, -2],
   Bright: [-3, -3, -2, -2, -1, 0, 1, 2, 3, 4, 5, 5, 4, 3, 2],
 };
 
 export type Slot = 'A' | 'B';
 
-export type DialogType = 'presets' | 'help' | 'status' | 'permission' | null;
+export type DialogType = 'help' | 'status' | 'permission' | null;
 
 export const STORAGE_KEYS = {
   gains: 'tone_eq_gains',
