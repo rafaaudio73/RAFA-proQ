@@ -1,0 +1,7 @@
+{
+  "name": "Tone EQ",
+  "description": "15-band graphic equalizer interface and audio spectrum visualizer with presets, A/B comparison, and undo/redo history.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

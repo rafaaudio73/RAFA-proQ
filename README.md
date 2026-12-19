@@ -1,34 +1,30 @@
 # Tone EQ
 
-Native Android equalizer interface and controller for the device output mix.
-Minimum Android version: Android 7.0 (API 24).
+React web rewrite of Tone EQ — a 15-band graphic equalizer interface and live audio spectrum visualizer originally built for Android.
 
-## Build
+## Features
 
-Install JDK 17, Gradle 8.9, and Android SDK Platform 35 / Build Tools 35.0.0,
-then run:
+- Interactive 15-band logarithmic frequency response graph (25 Hz to 16 kHz, ±12 dB) with Gaussian curve interpolation and band bars
+- Drag nodes directly on the canvas, use arrow keys, or adjust the horizontal gain slider for fine control
+- Built-in presets: Flat, Bass, Vocal, and Bright
+- A/B comparison slots and 30-step Undo/Redo history
+- Local persistence via `localStorage` (including legacy 5-band interpolation)
+- Optional live FFT spectrum visualizer powered by the Web Audio API (microphone input is analyzed locally and never recorded or routed to speakers)
+- Bypass toggle, Audio Status dialog, Help dialog, and Visualizer Permission dialog
+
+## Development
 
 ```sh
-sh build.sh
+npm install
+npm run dev
 ```
 
-The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
-GitHub Actions also builds this APK on pushes, pull requests, or manual dispatch
-and publishes it as the `tone-eq-debug-apk` workflow artifact.
+Build for production:
 
-## Device support
+```sh
+npm run build
+```
 
-The app requests Android's output-mix `Equalizer` effect on audio session 0 and
-uses the frequency bands and gain range reported by the device. Android and
-device firmware do not guarantee that third-party apps can control a global
-output effect. On unsupported devices the app displays the reported reason and
-does not claim that audio is being processed. Band count, frequencies, and gain
-range vary by device. This is a graphic equalizer, not a fully parametric EQ;
-the plotted curve and 15-band graph are estimates based on the reported bands.
-The graph visualizes 15 standard frequency points, while editable controls
-reflect the bands actually exposed by the device. The live output spectrum
-visualizer requires the Android audio permission and depends on firmware
-support for a global output-mix visualizer.
+## Browser note
 
-Android does not provide a general public API for reliably inserting a custom
-parametric processor into every app's audio output across Android 7 and newer.
+Web browsers do not allow web apps to modify the global system output mix of other applications. In this web version, the 15-band Web Audio API `BiquadFilterNode` peaking filter chain processes the live microphone stream for real-time visualization (without playing it back to prevent feedback).
