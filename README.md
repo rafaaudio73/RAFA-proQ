@@ -1,6 +1,6 @@
-# Tone EQ
+# RAFA DSP AUDIO
 
-React web rewrite of Tone EQ — a 15-band graphic equalizer interface and live audio spectrum visualizer originally built for Android.
+React web app for RAFA DSP AUDIO — a 15-band graphic equalizer interface and live colorful audio spectrum visualizer.
 
 ## Features
 

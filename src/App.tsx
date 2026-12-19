@@ -57,8 +57,8 @@ export function App() {
         <div className="flex items-center justify-between gap-3 min-w-0">
           <div className="min-w-0">
             <h1 className="flex items-baseline gap-1.5 text-base sm:text-lg font-bold tracking-[0.04em] leading-none whitespace-nowrap">
-              <span className="text-[#69E6D2]">TONE</span>
-              <span className="text-[#FFC857]">EQ</span>
+              <span className="text-[#69E6D2]">RAFA</span>
+              <span className="text-[#FFC857]">DSP AUDIO</span>
             </h1>
             <p className="mt-1 hidden sm:block text-[10px] font-semibold tracking-[0.06em] text-[#8A8D9A] whitespace-nowrap truncate">
               15-BAND GRAPH&nbsp;&nbsp;/&nbsp;&nbsp;DEVICE OUTPUT
@@ -133,8 +133,8 @@ export function App() {
             <button
               type="button"
               onClick={() => setOpenDialog('help')}
-              aria-label="Tentang Tone EQ"
-              title="Tentang Tone EQ"
+              aria-label="Tentang RAFA DSP AUDIO"
+              title="Tentang RAFA DSP AUDIO"
               className="h-9 md:h-8 md:w-9 rounded-[7px] bg-[#242730] text-xs font-bold text-[#8A8D9A] transition-colors hover:text-[#F4F4F7] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-[#69E6D2]"
             >
               ?

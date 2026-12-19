@@ -87,7 +87,7 @@ export function EqDialogs({
 
         {openDialog === 'help' && (
           <>
-            <h2 className="text-base font-bold text-[#F4F4F7]">Tentang Tone EQ</h2>
+            <h2 className="text-base font-bold text-[#F4F4F7]">Tentang RAFA DSP AUDIO</h2>
             <p className="mt-3 text-sm leading-relaxed text-[#D0D2DA]">
               Equalizer 15-band berbasis Web Audio dengan spectrum warna-warni
               64-band realtime. Sentuh titik pada grafik lalu geser vertikal
