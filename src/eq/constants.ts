@@ -55,9 +55,16 @@ export const STORAGE_KEYS = {
 
 export const MAX_HISTORY = 30;
 
+export const SPECTRUM_BAR_COUNT = 64;
+
+export type SpectrumSourceMode = 'none' | 'mic' | 'output' | 'file' | 'tone';
+
 export const VISUALIZER_STATUS_TEXT = {
-  waiting: 'VISUALIZER MENUNGGU IZIN AUDIO',
-  active: 'LIVE AUDIO SPECTRUM',
+  waiting: 'VISUALIZER MENUNGGU SUMBER AUDIO',
+  activeMic: 'LIVE AUDIO SPECTRUM • MIKROFON',
+  activeOutput: 'LIVE AUDIO SPECTRUM • OUTPUT TAB/SISTEM',
+  activeTone: 'LIVE AUDIO OUTPUT • UJI AUDIO',
   denied: 'IZIN AUDIO DIBUTUHKAN UNTUK VISUALIZER',
+  outputDenied: 'AKSES AUDIO OUTPUT DIBATALKAN',
   unsupported: 'VISUALIZER TIDAK DIDUKUNG PERANGKAT',
 } as const;
